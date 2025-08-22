@@ -1,0 +1,18 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: InsuranceClaimProcessor
+            expected-sender: ST12KQBFCSYCG63ETEM7A2HR664WPC5956XEJB4RR
+            cost: 51600
+            path: "contracts\\InsuranceClaimProcessor.clar"
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"
